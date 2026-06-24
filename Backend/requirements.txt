@@ -1,0 +1,10 @@
+langchain 
+langgraph 
+langchain-ollama 
+python-dotenv 
+fastapi 
+uvicorn
+langchain-openai
+tavily-python
+langchain-community
+langchain-tavily
