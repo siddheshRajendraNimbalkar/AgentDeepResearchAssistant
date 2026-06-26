@@ -8,3 +8,5 @@ langchain-openai
 tavily-python
 langchain-community
 langchain-tavily
+uvicorn 
+sse-starlette
