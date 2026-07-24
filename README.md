@@ -42,7 +42,7 @@ A Deep Research Assistant inspired by OpenAI Deep Research using **Ollama**, **L
 ### 1. Clone Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/siddheshRajendraNimbalkar/AgentDeepResearchAssistant
 cd backend
 ```
 
