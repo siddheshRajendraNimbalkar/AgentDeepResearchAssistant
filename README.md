@@ -115,7 +115,7 @@ LANGCHAIN_PROJECT='Multi-AgentDeepResearchAssistant'
 Run the LangGraph workflow:
 
 ```bash
-python test_graph.py
+python main:app --reload
 ```
 
 ---
