@@ -91,11 +91,21 @@ ollama pull qwen3:8b
 Create a `.env` file.
 
 ```env
-MODEL_NAME=qwen3:8b
+MODEL_NAME=qwen3:1.7b
 BASE_URL=http://localhost:11434
 TEMPERATURE=0
 
-TAVILY_API_KEY=your_api_key
+IS_OPENAI_API_KEY=false
+OPENAI_API_KEY=""
+OPENAI_MODEL = ""
+
+# TAVILY
+TAVILY_API_KEY=""
+
+LANGCHAIN_TRACING_V2=true
+LANGCHAIN_ENDPOINT='https://api.smith.langchain.com'
+LANGCHAIN_API_KEY=''
+LANGCHAIN_PROJECT='Multi-AgentDeepResearchAssistant'
 ```
 
 ---
